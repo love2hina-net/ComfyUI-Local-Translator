@@ -70,6 +70,9 @@ class ProxyForLM:
     def current_loaded_device(self):
         return self.model.device
 
+    def is_dynamic(self):
+        return False
+
     def model_size(self):
         return self._SIZE
 
